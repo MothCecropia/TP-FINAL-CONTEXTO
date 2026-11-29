@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<!--
+Esta págia html y su script muestran cómo usar la etiqueta <div> como
+contenedora de un sketch p5.js para poder posicionarlo donde queramos
+dentro de la página.
+-->
+
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <title>Ejemplo p5.js | Estructura</title>
+  <!-- Carga la librerías p5 y el scketch junto con la página. -->
+  <script src="../p5/p5.js"></script>
+  <script src="sketch.js"></script>
+</head>
+
+<body>
+  <h1>Contenido de la página</h1>
+  <!--
+  Dentro de esta etiqueta, a la que nos vamos a referir mediante el
+  nombre que le asignamos a id, vamos a posicionar nuestro sketch.
+  -->
+  <div id='contenedor-canvas'></div>
+
+  <p>El scketch lo pone en div, organizado con el texto.</p>
+</body>
+
+</html>

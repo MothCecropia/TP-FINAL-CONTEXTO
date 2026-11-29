@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<!--
+Este ejemplo es más complicado, pero muestra una característica interesante
+de p5.js que es insertar varios sketches, aunque sean simples, dentro de
+una misma página web.
+-->
+
+
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <title>Ejemplo p5.js | Estructura</title>
+  <!-- Carga las librerías p5 y p5.sound, y el scketch, junto con la página. -->
+  <script src="../p5/p5.js"></script>
+  <script src="sketch01.js"></script>
+  <script src="sketch02.js"></script>
+</head>
+
+<body>
+  <h1>Contenido de la página</h1>
+
+  <!-- Etiqueta que contiene el sketch01.js -->
+  <div id='contenedor-canvas01'></div>
+  <!-- <script src="sketch01.js"></script> -->
+
+  <p>El scketch lo pone en div, organizado con el texto.</p>
+
+  <!-- Etiqueta que contiene el sketch02.js -->
+  <div id='contenedor-canvas02'></div>
+  <!-- <script src="sketch02.js"></script> -->
+</body>
+
+</html>

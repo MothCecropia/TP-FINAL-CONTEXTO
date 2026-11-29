@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<!--
+Esta págia html y su script muestran cómo es la estructura de los archivos
+y cómo se definen las relaciones entre html y javascript para usar p5.js.
+-->
+
+<html lang="">
+
+<head>
+  <meta charset="utf-8">
+  <!--
+  Metadatos para el documento, define las propiedades de viewport.
+  Se usa para móviles, referencia:
+  https://developer.mozilla.org/es/docs/M%C3%B3vil/Viewport_meta_tag
+  Puede que lo vean en muchos ejemplos de p5.js en internet.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ejemplo p5.js | Estructura</title>
+
+  <!--
+  Los scripts se cargan con la etiqueta <script>. Los scripts que
+  se insertan en el encabezado se cargan con la página.
+
+  El camino al archivo js es relativo a este archivo html. Como son varios
+  ejemplos utilicé una carpeta que está más arriva en la estructura de
+  directorios, por eso precedo con "../" al nombre de la carpeta p5 que
+  es donde está la librería en nuestro servidor.
+-->
+
+  <!-- Carga las librerías p5 y p5.sound. -->
+  <script src="../p5/p5.js"></script>
+  <script src="../p5/addons/p5.sound.js"></script>
+  <!-- Este el script que contiene mi sketch. -->
+  <script src="sketch.js"></script>
+</head>
+
+<body>
+  <!-- Una página html común y corriente que usa la etiqueta <main>. -->
+  <main>
+    <h1>Contenido de la página</h1>
+    <p>El scketch lo pone al final de main.</p>
+  </main>
+  <!-- El canvas del sketch lo va a posicionar luego de la etiqueta <main> por defecto -->
+  <p>Texto desubicado.</p>
+</body>
+
+</html>
