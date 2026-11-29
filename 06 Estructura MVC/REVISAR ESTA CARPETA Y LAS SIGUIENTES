@@ -1,0 +1,2 @@
+Revisar los middleware de router y las rutas prohibidas a partir de login + sesión.
+Actualizar package.json porque ya no se pueden instalar las versiones viejas.
