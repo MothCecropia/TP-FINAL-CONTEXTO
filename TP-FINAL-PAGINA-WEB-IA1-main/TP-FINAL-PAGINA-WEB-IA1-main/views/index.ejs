@@ -1,0 +1,52 @@
+<%- include('partials/head') %>
+    <main class="pagina-perfil-aero">
+        <h1 class="barra-ventana-titulo">Entrecapas</h1>
+        <p>Sumá tus imágenes a una obra colectiva que nunca queda quieta: cada aporte se mezcla con el de los demás,
+            capa sobre capa.</p>
+
+        <section>
+
+            <% if (urlsObra.length>0) { %>
+                <script type="application/json" id="datos-obra">
+                <%- JSON.stringify(urlsObra) %>
+            </script>
+                <script>
+                    window.URLS_IMAGENES = JSON.parse(document.getElementById('datos-obra').textContent);
+                </script>
+
+                <div id="obra-comunitaria"></div>
+
+                <script src="/p5/p5.min.js"></script>
+                <script src="/p5/colectivo.js"></script>
+                <% } else { %>
+                    <p>Todavía no hay obras. Sé la primer persona en sumar la tuya.</p>
+                    <% } %>
+        </section>
+
+        <section id="acceso">
+
+            <% if (locals.usuario) { %>
+                <a href="/user/perfil">Ir a mi perfil</a>
+                <% } else { %>
+
+                    <div>
+                        <button type="button" data-form="login" class="boton-aero">Ingresar</button>
+                        <button type="button" data-form="signup" class="boton-aero">Registrarse</button>
+                    </div>
+
+                    <script>
+                        const botones = document.querySelectorAll('[data-form]');
+                        const formularios = document.querySelectorAll('#acceso form');
+
+                        botones.forEach(boton => boton.addEventListener('click', () => mostrar(boton.dataset.form)));
+                        mostrar(location.hash.slice(1));
+                        window.addEventListener('hashchange', () => mostrar(location.hash.slice(1)));
+
+                        function mostrar(id) {
+                            formularios.forEach(form => form.hidden = form.id !== id);
+                        }
+                    </script>
+                    <% } %>
+        </section>
+    </main>
+    <%- include('partials/foot') %>

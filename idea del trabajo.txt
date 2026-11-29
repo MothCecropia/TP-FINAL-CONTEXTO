@@ -1,0 +1,74 @@
+INFORMÁTICA APLICADA I
+
+Cátedra Lucas Samaruga — Trabajo Final, Entrega I
+
+Grupo 4: Camila Herrera, Micaela Monti y Lara Yaciura
+
+Entrecapas
+
+Un foro de artistas visuales y collages digitales
+
+Temática y concepto
+
+“Entre Capas” es un foro pensado para artistas visuales, donde pueden subir sus producciones y recorrer las de otros artistas. La idea es crear un espacio para mostrar obras y explorar distintas formas de transformarlas a través del collage.
+
+El proyecto tiene dos propuestas principales: un collage individual en 2D, que se genera a partir de las imágenes que sube cada usuario, y un collage colectivo en 3D, que se construye con imágenes de todos los artistas que participan en el foro.
+
+En los dos casos, las imágenes se combinan mediante capas, superposiciones y fragmentos, formando composiciones nuevas. Buscamos que las imágenes no aparezcan simplemente una al lado de la otra, sino que se mezclen y se relacionen entre sí, creando diferentes formas y resultados.
+La interacción dentro del foro se da a través de las obras. Los usuarios pueden visitar otros perfiles, explorar sus collages y modificarlos de manera temporal, pero no hay chat ni comentarios entre artistas.
+
+ Estética visual
+
+La estética del sitio combina la lógica del collage y el fotomontaje con referencias a las páginas web de los años 2000. Buscamos una apariencia cargada y experimental, con muchos elementos visuales, superposiciones, texturas, recortes, tipografías intervenidas y diferentes tamaños de imágenes.
+
+También queremos recuperar algunos recursos visuales de las páginas de esa época, como ventanas, marcos, botones, fondos estampados, brillos, efectos y elementos decorativos propios de las primeras interfaces de internet. La intención es lograr una estética dosmilera.
+Esta identidad visual estará presente en todo el sitio, tanto en la página principal como en los perfiles y en las obras generadas.
+
+ Funcionamiento
+
+Primera etapa : registro y carga de imágenes
+
+Cada artista podrá registrarse, crear su perfil y subir un mínimo de 15 imágenes de sus producciones. Estas imágenes serán la base para generar su collage individual. Desde su perfil también podrá consultar y administrar las imágenes que haya cargado.
+
+Segunda etapa: collage individual en 2D
+
+Cada perfil tendrá, además del collage generado, una pequeña galería donde se podrán ver las imágenes originales que subió el artista.
+
+A partir de las imágenes de cada usuario, el sitio generará un collage en 2D formado por varias capas superpuestas. Las imágenes podrán aparecer recortadas, repetidas, con distintos tamaños y combinadas entre sí.
+
+Las personas que visiten el perfil podrán interactuar con el collage quitando u ocultando capas para descubrir otras partes de la composición y generar distintas versiones. También podrán descargar el resultado que hayan creado, estos cambios serán temporales y no modificarán el collage original del perfil. Cuando se vuelva a cargar la página, la composición regresará a su estado inicial.
+
+Tercera etapa: collage colectivo en 3D
+
+Además de los collages individuales, habrá un collage general en 3D que se generará utilizando una selección de imágenes de todos los artistas que hayan participado en el foro,
+la idea es reunir imágenes de distintas personas en una misma composición tridimensional, formando una obra que represente al conjunto de usuarios.
+
+Este collage también podrá ser intervenido mediante un pincel que permita borrar partes de la composición y revelar las capas que se encuentran debajo. El pincel tendrá un área de borrado limitada y, cuando se agote, dejará de funcionar.
+
+Los usuarios podrán deshacer y rehacer sus acciones para recuperar lo que borraron o volver a aplicar una modificación. Estas intervenciones serán temporales y personales: no cambiarán la composición original ni lo que ven los demás usuarios. Al recargar la página, el collage volverá a su estado inicial.
+
+Cuarta etapa: exploración del foro
+
+Los usuarios podrán recorrer los perfiles de otros artistas, ver sus galerías de imágenes originales, experimentar con sus collages individuales y explorar el collage colectivo.
+
+De esta manera, el foro funcionará como un espacio donde se puedan descubrir distintas producciones visuales y experimentar con ellas, sin necesidad de incorporar herramientas de comunicación entre los usuarios.
+
+Referencias artísticas
+
+Para desarrollar el proyecto tomamos como referencia a distintos artistas que trabajan con imágenes, recortes, superposiciones y composiciones digitales.
+
+- Hannah Höch: sus fotomontajes nos interesan por la forma en que combina recortes de distintas imágenes para crear composiciones nuevas.
+- Wangechi Mutu: sus obras mezclan fragmentos de cuerpos, imágenes y texturas, generando figuras híbridas y composiciones muy cargadas.
+- Refik Anadol: nos interesa por la manera en que transforma grandes cantidades de imágenes y datos en obras digitales y espacios visuales inmersivos.
+
+Estas referencias nos sirven para pensar tanto la construcción de los collages individuales como la composición colectiva en 3D.
+
+ Herramientas:
+
+Express, nodemon, p5.js, better-sqlite3 y formidable.
+
+ Objetivo:
+
+Con Entre capas buscamos explorar distintas formas de trabajar con imágenes a través del collage, permitiendo que las producciones de cada artista se transformen en nuevas composiciones.
+
+El proyecto combina collages individuales, que cada visitante puede intervenir y descargar, con una obra colectiva en 3D construida a partir de las imágenes de todos los usuarios. La idea es que las imágenes puedan adquirir nuevas formas y relaciones al combinarse con otras, y que cada persona pueda experimentar con esas transformaciones.

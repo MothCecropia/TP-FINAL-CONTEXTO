@@ -1,0 +1,39 @@
+Consigna TP Final - Sitio Web de Arte Colaborativo
+NO SE PUEDE UTILIZAR LA IA PARA QUE LES HAGA EL TRABAJO
+
+DEBE UTILIZAR LOS RECURSOS Y EL MODELO VISTO EN CLASE, EL TRABAJO SE CONSTRUYE SOBRE EL MODELO
+
+Desarrollar, a partir de la estructura de sitio y los recursos vistos en clase (proyecto modelo de la última clase), un sitio web artístico de caracter colaborativo. Esto significa que los usuarios (después de hacer login en el sitio) pueden subir información de algún tipo (texto, imágenes, contestar encuestas, etc) y esta información creará una obra de arte visual colaborativa a partir de la representación de los datos.
+
+El sitio de cumplir con las siguientes especificaciones:
+
+Temática clara y estilo coherente en cada una de las páginas (endpoints).
+Sistema de registro e ingreso de usuario.
+Contar con una página de usuario donde cada usuario/a pueda administrar su perfil e información: cargar, borrar, editar datos, etc.
+Por lo menos un sketch en p5.js
+Una visualización en forma de obra de arte compuesta de la información contribuida por los/las usuarios/as.
+Cronograma y desarrollo de las entregas
+Por los problemas de tiempo que tuvimos este año vamos a dividir las entregas en tres y dejar la abierta la posibilidad de que terminen el trabajo en la entrega 4 o cuando rindan el final.
+
+Entrega 1F
+Deberán realizar una presentación (como en el primer TP de processing) de no mas de 5 minutos (no puede ser más de este tiempo) que describa lo siguiente:
+
+Temática de la web
+Referencias
+Explicación del funcionamiento
+Que herramientas se van a utilizar
+Entrega 2F
+Se entregará la estructura básica de todo el sitio con un sistema de login funcionando. La estructura debe ser funcional, es decir, se debe poder navegar desde el navegador y les usuaries deben poder registrarse e ingresar a las distintas páginas. No hace falta tener toda la funcionalidad del sitio terminada pero debe contener los siguiente:
+
+Tener definidos todos los endpoints.
+Tener definida la navegación por enlaces coherentemente (no se puede tener que tipear las url para ingresar a las páginas).
+Tener un estilo/estética de página, aunque sea básico, bien definido.
+Entrega 3F
+Realizar una primera visualización de la información que han subido todos los usuarios al sitio. No hace falta que sea la visualización final o el uso que le quieren dar a los datos sino que pueden acceder a ellos y mostrarlos en una página.
+
+Entrega 4F
+Trabajo terminado o recuperación de las entregas anteriores.
+
+El trabajo terminado de incluir: - Todo lo visto anteriormente. - Todos los enpoints bien definidos. - Todos los estilos bien definidos para cada página. - La navegación por enlaces. - Una página, que no requiera logueo, con la obra utilizando un sketch de processing. - El sketch debe utilizar la información subida por los/las usuarios/as.
+
+Con la finalización del trabajo se aprueba la materia. Para el final solo se tienen que inscribir en la mesa para que les pase la nota en el acta de la mesa, no hay que asistir a la mesa final.
